@@ -1,3 +1,5 @@
+This page includes general notes and observations for BandKit's behaviour.
+
 ## Public & Private Data
 
 BandKit provides functions to fetch public and private data (with the correct token). One such case is when fetching a user's library data, where BandKit offers a function for both.
