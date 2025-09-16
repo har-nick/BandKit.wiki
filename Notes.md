@@ -1,4 +1,4 @@
-This page includes general notes and observations for BandKit's behaviour.
+This page includes general notes and observations for BandKit's behaviour and processes.
 
 ## Public & Private Data
 
