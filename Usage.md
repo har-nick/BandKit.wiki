@@ -1,5 +1,3 @@
-# Usage
-
 This page will cover general usage of BandKit, including the general process of implementation.
 
 ## Implementation
