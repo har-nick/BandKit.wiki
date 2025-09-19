@@ -12,7 +12,7 @@ Be aware that, naturally, fetching public data will not offer you the same bread
 
 BandKit implements the `Closeable` interface to ensure resources aren't kept after the instance is destroyed.
 
-This behaviour only occurs if the user is **NOT** passing their own client, so the onus is on your to ensure all threads are closed.
+This behaviour only occurs if the user is **NOT** passing their own client, so the onus is on you to ensure all threads are closed if you do. 
 
 ## On Downloading Items
 
