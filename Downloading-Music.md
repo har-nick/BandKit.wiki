@@ -4,7 +4,7 @@ This would normally go under [Usage](https://github.com/har-nick/BandKit/wiki/Us
 Download links returned by Bandcamp aren't direct. They link to a sort of "gateway", where the user can pick their desired format before downloading. BandKit gets around this by scraping this gateway page's HTML for direct links contained within.
 
 ## Getting Your Download Links
-Bandcamp provides links to download data at [`OwnedLibraryItemsResponse.downloadUrls`](https://github.com/har-nick/BandKit/blob/master/library/src/commonMain/kotlin/uk/co/harnick/bandkit/library/dto/item/owned/OwnedLibraryItemsResponse.kt#L21) as a Map.
+BandKit provides links to download data at [`OwnedLibraryItemsResponse.downloadUrls`](https://github.com/har-nick/BandKit/blob/master/library/src/commonMain/kotlin/uk/co/harnick/bandkit/library/dto/item/owned/OwnedLibraryItemsResponse.kt#L21) as a Map.
 
 Each key is the purchase ID of the item, prefixed with `p`, e.g: `p123456789`. Typically, this prefix is reserved for "Package" items, which are purchases that include physical items, like merchandise or records, however this isn't the case here. All items, regardless of their "type" are prefixed with `p`.
 
