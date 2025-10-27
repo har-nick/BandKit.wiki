@@ -11,8 +11,8 @@ Each key is the purchase ID of the item, prefixed with `p`, e.g: `p123456789`. T
 You can filter the results to get the gateway for the item you want like so:
 
 ```kotlin
-    val downloadUrlKey = "p${it.saleId}"
-    val downloadUrl = downloadUrls[downloadUrlKey] ?: throw Exception("Could not find download link at key: $downloadUrlKey")
+val downloadUrlKey = "p${it.saleId}"
+val downloadUrl = downloadUrls[downloadUrlKey] ?: throw Exception("Could not find download link at key: $downloadUrlKey")
 ```
 
 Once done, you can use [`BandKit.fetchItemDownloadLinks`](https://github.com/har-nick/BandKit/blob/master/library/src/commonMain/kotlin/uk/co/harnick/bandkit/library/fetchItemDownloadLinks.kt#L25) to return a collection of supported codecs as keys, with their associated direct links as values.
